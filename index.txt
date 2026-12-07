@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/13kg3m933jl4l.js"
+3:I[45731,["$2"],"default"]
+4:I[98813,["$2"],"default"]
+5:I[70119,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[22016,["$2"],""]
+9:I[77518,["$2"],"default"]
+b:"/_next/static/chunks/3l6fjrw80j-zq.js"
+c:I[92349,["$2","$b"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/13kf1a5zf-prs.css","style"]
+:HL["/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/e8020468b283096f-s.p.2qpii4b6jmzj9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/3l6fjrw80j-zq.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13kf1a5zf-prs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/13kg3m933jl4l.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dLRXuG_variable FlWcgG_variable _78ed6G_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#content","children":"Skip to content"}],["$","$L3",null,{}],["$","div",null,{"className":"veil","aria-hidden":"true"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","div",null,{"id":"content","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"page page-center","children":[["$","p",null,{"className":"eyebrow","children":"Error 404"}],["$","h1",null,{"className":"page-title tagline-sized","children":[["$","span",null,{"className":"fill","children":"Lost in"}],["$","br",null,{}],["$","span",null,{"className":"stroke","children":"deep space."}]]}],["$","p",null,{"className":"page-intro","children":"This page doesn't exist. Head back to base and pick a track."}],["$","div",null,{"className":"cta","children":[["$","$L8",null,{"className":"btn btn-primary","href":"/","children":"Back home"}],["$","$L8",null,{"className":"btn btn-ghost","href":"/projects","children":"View projects"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L9",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13kf1a5zf-prs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"N-t4ON_nBqsvRw45vSUjk"}
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]
+17:I[27201,["$2"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"Auhi Tanjil Ahsan · Analyst"}],["$","meta","1",{"name":"description","content":"Auhi Tanjil Ahsan: Finance + MIS graduate from SFU Beedie, focused on credit risk, KYC/AML, business analysis and applied AI."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.241uhse9o6h__.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","3",{}]]

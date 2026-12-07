@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/13kg3m933jl4l.js"
+3:I[45731,["$2"],"default"]
+4:I[98813,["$2"],"default"]
+5:I[70119,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[22016,["$2"],""]
+9:I[77518,["$2"],"default"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/13kf1a5zf-prs.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page page-center","children":[["$","p",null,{"className":"eyebrow","children":"Contact"}],["$","h1",null,{"className":"page-title tagline-sized","children":[["$","span",null,{"className":"fill","children":"Open a"}],["$","br",null,{}],["$","span",null,{"className":"stroke","children":"channel."}]]}],["$","p",null,{"className":"page-intro","children":"Open to analyst roles in Vancouver and Toronto. The fastest way to reach me is email."}],["$","div",null,{"className":"cta","children":[["$","a",null,{"className":"btn btn-primary","href":"mailto:auhitanjilahsan@gmail.com","children":"Email me"}],["$","a",null,{"className":"btn btn-ghost","href":"https://www.linkedin.com/in/auhitanjilahsan","target":"_blank","rel":"noreferrer","children":"LinkedIn"}]]}],["$","p",null,{"className":"contact-meta","children":["auhitanjilahsan@gmail.com"," · ","Vancouver, BC"]}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"contact","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13kf1a5zf-prs.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/13kg3m933jl4l.js","async":true}]],["$","html",null,{"lang":"en","className":"dLRXuG_variable FlWcgG_variable _78ed6G_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#content","children":"Skip to content"}],["$","$L3",null,{}],["$","div",null,{"className":"veil","aria-hidden":"true"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","div",null,{"id":"content","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"page page-center","children":[["$","p",null,{"className":"eyebrow","children":"Error 404"}],["$","h1",null,{"className":"page-title tagline-sized","children":[["$","span",null,{"className":"fill","children":"Lost in"}],["$","br",null,{}],["$","span",null,{"className":"stroke","children":"deep space."}]]}],["$","p",null,{"className":"page-intro","children":"This page doesn't exist. Head back to base and pick a track."}],["$","div",null,{"className":"cta","children":[["$","$L8",null,{"className":"btn btn-primary","href":"/","children":"Back home"}],["$","$L8",null,{"className":"btn btn-ghost","href":"/projects","children":"View projects"}]]}]]}],[]]}]}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact · Auhi Tanjil Ahsan"}],["$","meta","1",{"name":"description","content":"Auhi Tanjil Ahsan: Finance + MIS graduate from SFU Beedie, focused on credit risk, KYC/AML, business analysis and applied AI."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.241uhse9o6h__.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"N-t4ON_nBqsvRw45vSUjk"}
+12:null
+b:300
+1a:true
+b:C
+d:"$undefined"
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"
